@@ -1,5 +1,5 @@
 const Habit = require("../models/Habit");
-const Video = require("../models/Video");
+const Video = require("../models/video");
 const User = require("../models/User");
 
 const getDashboardStats = async (
